@@ -15,14 +15,14 @@ export default function RootLayout({ children }) {
         <html lang="en">
             <head>
                 {/* HAM Voice Widget */}
-                <script src="https://voicesaasbd2-production.up.railway.app/cdn/apex-voice.js"></script>
+                <script src="https://voicerail-platform-production.up.railway.app/cdn/apex-voice.js"></script>
                 <script dangerouslySetInnerHTML={{
                     __html: `
                         window.addEventListener('load', () => {
                             ApexVoice.init({
                                 apiKey: "ham_5a18c296",
                                 companyName: "gocart",
-                                serverUrl: 'voicesaasbd2-production.up.railway.app',
+                                serverUrl: 'voicerail-platform-production.up.railway.app',
                                 systemInstruction: "Tu es l'assistant IA GoCart. Aide l'utilisateur avec les produits du catalogue.\\nVoici les produits disponibles dans le catalogue avec leurs identifiants (IDs) :\\n- ID 'prod_1': Modern table lamp ($299)\\n- ID 'prod_2': Smart speaker gray ($349)\\n- ID 'prod_3': Smart watch white ($499)\\n- ID 'prod_4': Wireless headphones ($599)\\n- ID 'prod_5': Smart watch black ($399)\\n- ID 'prod_6': Security Camera ($450)\\n- ID 'prod_7': Smart Pen for iPad ($750)\\n- ID 'prod_8': Home Theater ($899)\\n- ID 'prod_9': Apple Wireless Earbuds ($799)\\n- ID 'prod_10': Apple Smart Watch ($1499)\\n- ID 'prod_11': RGB Gaming Mouse ($249)\\n- ID 'prod_12': Smart Home Cleaner ($1699)\\n\\nQuand l'utilisateur parle d'un produit, s'il souhaite le voir, avoir plus d'informations dessus ou aller sur sa page, tu DOIS appeler la fonction 'view_product' avec le 'productId' correspondant.",
                                 tools: [
                                     {
