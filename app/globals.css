@@ -20,3 +20,12 @@
 .no-scrollbar::-webkit-scrollbar {
     display: none;
 }
+/* Voxelle mark on the voice widget button (the widget script injects its own styles later, hence !important) */
+#apex-voice-btn {
+    background: #fff url('/voxelle-mark.png') center / 44px no-repeat !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+#apex-voice-btn svg {
+    display: none;
+}
