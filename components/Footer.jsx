@@ -32,9 +32,9 @@ const Footer = () => {
         {
             title: "CONTACT",
             links: [
-                { text: "+1-212-456-7890", path: '/', icon: MailIcon },
-                { text: "contact@example.com", path: '/', icon: PhoneIcon },
-                { text: "794 Francisco, 94102", path: '/', icon: MapPinIcon }
+                { text: "+212 6 61 48 27 93", path: '/', icon: PhoneIcon },
+                { text: "contact@gocart.ma", path: '/', icon: MailIcon },
+                { text: "Boulevard d'Anfa, Casablanca 20000", path: '/', icon: MapPinIcon }
             ]
         }
     ];
