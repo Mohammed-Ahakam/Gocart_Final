@@ -22,9 +22,13 @@
 }
 /* Voxelle mark on the voice widget button (the widget script injects its own styles later, hence !important) */
 #apex-voice-btn {
-    background:
-        url('/voxelle-mark.png') center / 44px no-repeat,
-        linear-gradient(135deg, #0099ff 0%, #3d5afe 50%, #7b2ff7 100%) !important;
+    background: #fff url('/voxelle-mark.png') center / 44px no-repeat !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+/* Stronger shadow so the white button stands out on white pages; .apex-active keeps the widget's pulse */
+body #apex-voice-btn:not(.apex-active) {
+    box-shadow: 0 8px 24px rgba(49, 46, 129, 0.32), 0 2px 8px rgba(15, 23, 42, 0.18);
 }
 
 #apex-voice-btn svg {
